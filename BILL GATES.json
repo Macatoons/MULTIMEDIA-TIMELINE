@@ -1,0 +1,146 @@
+{
+	"title": {
+		"media": {
+			"url": "https://cdn.britannica.com/47/188747-050-1D34E743/Bill-Gates-2011.jpg",
+			"caption": "Bill Gates a pioneer of the microcomputer",
+			"credit": "<a href='http://www.flickr.com/photos/tm_10001/'></a>"
+		},
+		"text": {
+			"headline": "BILL GATES<br/> 1955 - Present",
+			"text": "<p>Bill Gates, born in 1955, co-founded Microsoft in 1975, revolutionizing personal computing. He later became a prominent philanthropist through the Bill & Melinda Gates Foundation, focusing on global health and education initiatives..</p>"
+		}
+	},
+	"events": [
+		{
+		"media": {
+  "url": "https://i.pinimg.com/originals/f3/af/c9/f3afc96faeab83be15936c29bb4dd08d.jpg",
+  "caption": "Early interest in computers and programming",
+  "credit": "Photo of Bill Gates via MSN/Associated Press"
+
+			},
+
+			"start_date": {
+				"month": "10",
+				"day": "28",
+				"year": "1955"
+			},
+			"text": {
+				"headline": "Early Life and Education",
+				"text": "<p>Bill Gates was born on October 28, 1955, in Seattle, Washington. He grew up in a well-educated family and showed an early interest in computers and programming.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://youtu.be/BnYLGUsanPw?si=g1-c4M5dXVtntCaH",
+				"caption": "where he first encountered computers. He developed his programming skills and met Paul Allen",
+				"credit": "<a href=\"https://youtu.be/BnYLGUsanPw?si=g1-c4M5dXVtntCaH\">Unidisc Music</a>"
+			},
+			"start_date": {
+				"year": "1969"
+			},
+			"text": {
+				"headline": "Education at Lakeside School ",
+				"text": "Gates attended Lakeside School, where he first encountered computers. He developed his programming skills and met Paul Allen, who would later become his business partner."
+			}
+		},
+		{
+			"media": {
+				"url": "https://i.redd.it/zsiwnhcn3wfy.jpg",
+				"caption": " took advanced mathematics and computer science courses. ",
+				"credit": "https://en.wikipedia.org/wiki/Bill_gates"
+			},
+			"start_date": {
+				"year": "1973"
+			},
+			"text": {
+				"headline": "Harvard University",
+				"text": "Gates enrolled at Harvard College in 1973, where he studied mathematics and computer science. However, he dropped out in 1975 to pursue his passion for software development."
+			}
+		},
+		{
+			"media": {
+				"url": "https://content.money.com/wp-content/uploads/2018/01/180117-bill-gates-ceo-microsoft.jpg",
+				"caption": "developing software for microcomputers.",
+				"credit": "https://www.britannica.com/money/Bill-Gates"
+			},
+			"start_date": {
+				"year": "1975"
+			},
+			"text": {
+				"headline": "Founding Microsoft",
+				"text": "In 1975, Gates and Paul Allen co-founded Microsoft. The company initially focused on developing software for personal computers, starting with a version of BASIC for the Altair 8800."
+			}
+		},
+		{
+			"media": {
+				"url": "https://timesofindia.indiatimes.com/photo/66555533.cms",
+				"caption": "Introducing Windows",
+				"credit": "https://www.britannica.com/money/Bill-Gates"
+			},
+			"start_date": {
+				"year": "1985"
+			},
+			"text": {
+				"headline": "Rise of Windows",
+				"text": "Microsoft launched Windows 1.0 in 1985, marking a significant milestone in the software industry. Windows became the dominant operating system for personal computers."
+			}
+		},
+		{
+			"media": {
+				"url": "https://youtu.be/MW_OE0aCVTk?si=9ieg2NdNW2s-bDzh",
+				"caption": "a net worth of $12.9 billion",
+				"credit": "start up stories"
+			},
+			"start_date": {
+				"year": "1995"
+			},
+			"text": {
+				"headline": "Becoming a Billionaire",
+				"text": "Gates became the world's youngest billionaire at the age of 31, with a net worth of $12.9 billion, as Microsoft continued to grow and dominate the software market."
+			}
+		},
+		{
+			"media": {
+				"url": "https://fm.cnbc.com/applications/cnbc.com/resources/img/editorial/2011/08/23/33890425-Gates_Intro_Slide.600x400.jpg?v=1258062538",
+				"caption": "The Philanthrophy",
+				"credit": "<a href='http://grammy.org'>CNBC</a>"
+			},
+			"start_date": {
+				"year": "2000"
+			},
+			"text": {
+				"headline": "Philanthropy Begins",
+				"text": "In 2000, Gates and his then-wife Melinda established the Bill & Melinda Gates Foundation, focusing on global health, education, and poverty alleviation."
+			}
+		},
+		{
+			"media": {
+				"url": "https://tse3.mm.bing.net/th/id/OIP.dOlBqszp0fUcLjnwGGMAkgHaEX?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+				"caption": "The Gates Foundation",
+				"credit": "Arista Records Inc."
+			},
+			"start_date": {
+				"year": "2010"
+			},
+			"text": {
+				"headline": "Global Health Initiatives",
+				"text": "Multiplatinum second album sells more than 20 million copies worldwide. With 'Whitney', Houston became the first female artist to produce four number 1 singles on one album including \"I Wanna Dance With Somebody,' 'Didn't We Almost Have It All,' 'So Emotional' and 'Where Do Broken Hearts Go.'"
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.hindustantimes.com/ht-img/img/2023/08/25/550x309/bill_gates_1692964425693_1692964425976.jpg",
+				"caption": "\"THE PRESENT\" ",
+				"credit": "HISDUSTANTIMES"
+			},
+			"start_date": {
+				"year": "2025"
+			},
+			"text": {
+				"headline": "Present",
+				"text": "Continues to work through the Gates Foundation on global challenges including climate change, disease eradication, and education reform."
+			}
+		}
+		
+	]
+}

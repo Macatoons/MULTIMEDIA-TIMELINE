@@ -1,0 +1,69 @@
+<html>
+<head>
+    <link title="timeline-styles" rel="stylesheet" 
+          href="https://cdn.knightlab.com/libs/timeline3/latest/css/timeline.css">
+    <script src="https://cdn.knightlab.com/libs/timeline3/latest/js/timeline.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"
+        integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+    <!--  Custom headline styles -->
+    <style>
+      /* MAIN title headline (top introduction) */
+      .tl-timeline .tl-headline {
+        color: #1a73e8; /* Blue */
+        font-family: "Georgia", serif;
+      }
+
+      /* Event 1 (first slide after title) */
+      .tl-slide:nth-of-type(2) .tl-headline {
+        color: #e63946; /* Red */
+      }
+
+      /* Event 2 */
+      .tl-slide:nth-of-type(3) .tl-headline {
+        color: #2a9d8f; /* Teal */
+      }
+
+      /* Event 3 */
+      .tl-slide:nth-of-type(4) .tl-headline {
+        color: #f4a261; /* Orange */
+      }
+
+      /* Event 4 */
+      .tl-slide:nth-of-type(5) .tl-headline {
+        color: #9b5de5; /* Purple */
+      }
+
+      /* Event 5 */
+      .tl-slide:nth-of-type(6) .tl-headline {
+        color: #06d6a0; /* Green */
+      }
+      /* Event 6 */
+      .tl-slide:nth-of-type(7) .tl-headline {
+        color: #c7dc0d; /* yellow */
+      }
+      /* Event 7 */
+      .tl-slide:nth-of-type(8) .tl-headline {
+        color: #18010ffc; /* black */
+      }
+      /* Event 8 */
+      .tl-slide:nth-of-type(9) .tl-headline {
+        color: #06d6a0; /* Green */
+      }
+      /* Event 9 */
+      .tl-slide:nth-of-type(10) .tl-headline {
+        color: #1a73e8; /* Blue */
+      }
+    </style>
+
+    <script type="text/javascript">
+        $.getJSON("BILL GATES.json", function (data) {
+            var timeline_json = data;
+            window.timeline = new TL.Timeline('timeline-embed', timeline_json);
+        });
+    </script>
+</head>
+<body>      
+    <div id='timeline-embed' style="width: 100%; height: 600px"></div>
+</body>
+</html>
